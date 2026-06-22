@@ -7,3 +7,11 @@ const students = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+const total = students
+    .filter((students) => students.score > 50)
+    .map((students) => students.score * 1.1)
+    .reduce((sum,curr) => sum + curr,0)
+
+    console.log(`Total score is ${total}`)
+
+    

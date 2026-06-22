@@ -25,15 +25,15 @@ const betaSoftWithCompany = betaSoft.map(employee => ({
   company: "betaSoft"
 }));
 
-const allEmployees = [...alphaTechWithCompany, ...betaSoftWithCompany];
+const allEmployees = [...alphaTechWithCompany, ...betaSoftWithCompany,...gammaDev];//จุดที่1
 
 const result = allEmployees.filter((employee) => {
-  return employee.department === 'Enginring' && employee.age >= 20;
+  return employee.department === 'Engineering' && employee.age >= 20; //จุดที่2
 }).map((employee) => {
   return {
     name: employee.name,
-    company: '' 
-  };
+    company: employee.company  //จุดที่3
+  }; 
 });
 
 console.log(result);
